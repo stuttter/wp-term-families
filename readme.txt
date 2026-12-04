@@ -3,7 +3,7 @@ Contributors:      johnjamesjacoby, stuttter
 Tags:              taxonomy, term, meta, metadata, family
 Requires PHP:      5.6.20
 Requires at least: 4.4
-Tested up to:      7.1
+Tested up to:      7.2
 Stable tag:        2.0.0
 License:           GPLv2 or later
 License URI:       http://www.gnu.org/licenses/gpl-2.0.html
